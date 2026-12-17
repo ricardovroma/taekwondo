@@ -46,6 +46,7 @@ Na pasta de cada movimento vão: imagens (`01.jpg`, `02.jpg`…), `.gif`, vídeo
 - `data/movimentos.json`: **gerado pelo script, não editar à mão.** Formato: `faixas[] > categorias[] > movimentos[]`.
   Cada movimento tem `ordem`, `nome`, `pasta` (ID no Drive), `descricao` e `midia[]` (`{id, tipo: imagem|gif|video, nome}`).
 - `data/teoria.json`: editado à mão. Tem Iron, Kuryong (termo e significado), pontos vulneráveis e as variações das notas de rodapé, separados pelo número da faixa.
+- `data/referencias.json`: editado à mão. Vídeos de referência do YouTube por movimento, com a chave sendo o ID da pasta do movimento no Drive. São exibidos com o player oficial (youtube-nocookie), nunca baixados, e aparecem depois da mídia própria do Drive com o selo "referência · YouTube". Por enquanto só Ap Tchagui (10º Gub) e Saju Dirugui (10º e 9º Gub) têm referência, como teste.
 - `scripts/atualizar_dados.py`: usa só a biblioteca padrão do Python. Lê o Drive pela API v3 com uma chave de API (`GOOGLE_API_KEY`) e regrava `data/movimentos.json`.
 - `.github/workflows/atualizar-dados.yml`: roda o script todo dia e também pelo botão "Run workflow", e faz commit se algo mudou. Usa o secret `GOOGLE_API_KEY`.
 

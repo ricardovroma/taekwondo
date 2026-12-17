@@ -1,0 +1,12 @@
+{
+  "_comentario": "Vídeos de referência do YouTube, exibidos com o player oficial (não são baixados). A chave é o ID da pasta do movimento no Drive (campo 'pasta' em movimentos.json). Editado à mão.",
+  "1riffEJXiTF8g1GAxgOyMrdAK6NemVyho": [
+    { "youtube": "lq5NkYgVprQ", "titulo": "Taekwondo Fundamentals: Front kick (ap chagi)", "movimento": "Ap Tchagui" }
+  ],
+  "1fFjIFCgVCGsrxl0CYzfah5o4WJ_f7HOO": [
+    { "youtube": "UFLts3DNDWw", "titulo": "Saju Jirugi - Four Directional Punch & Block", "movimento": "Saju Dirugui" }
+  ],
+  "12kFUGIS8TZ7TmzQerYjRpX69DdvElXag": [
+    { "youtube": "UFLts3DNDWw", "titulo": "Saju Jirugi - Four Directional Punch & Block", "movimento": "Saju Dirugui" }
+  ]
+}
