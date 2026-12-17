@@ -1,0 +1,33 @@
+name: Atualizar dados do Drive
+
+on:
+  workflow_dispatch:        # botão "Run workflow" na aba Actions
+  schedule:
+    - cron: "17 9 * * *"    # todo dia, 06:17 em Brasília
+
+permissions:
+  contents: write
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Ler o Google Drive
+        env:
+          GOOGLE_API_KEY: ${{ secrets.GOOGLE_API_KEY }}
+        run: python scripts/atualizar_dados.py
+      - name: Salvar se mudou
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git diff --quiet -I '"atualizado_em"' data/movimentos.json; then
+            echo "Nada novo no Drive."
+          else
+            git add data/movimentos.json
+            git commit -m "Atualiza dados do Drive"
+            git push
+          fi

@@ -1,0 +1,1040 @@
+{
+  "atualizado_em": "2026-12-17T15:46:58+00:00",
+  "pasta_raiz": "16buo8zGaJRQRYls1uvfKAZ1d7daP0we-",
+  "faixas": [
+    {
+      "ordem": 1,
+      "nome": "Faixa Branca",
+      "gub": "10º Gub",
+      "pasta": "1MIg4ExDy6yjrTp2zTSCdtjkv-wxw5k7H",
+      "categorias": [
+        {
+          "ordem": 1,
+          "nome": "Sogui",
+          "subtitulo": "Base",
+          "pasta": "1HsHJAdbZnK4QRu3vq5PxBPyHNlTheR9H",
+          "descricao": "",
+          "midia": [],
+          "movimentos": [
+            {
+              "ordem": 1,
+              "nome": "Moa Sogui",
+              "pasta": "1GoitZWGQjD5ONc_dIrQQZO5YjPZnyKZc",
+              "descricao": "",
+              "midia": []
+            },
+            {
+              "ordem": 2,
+              "nome": "Narani Sogui",
+              "pasta": "1uPi_Q6Y9WySD3bqV5SEVhdmR1WQRLLe8",
+              "descricao": "",
+              "midia": []
+            },
+            {
+              "ordem": 3,
+              "nome": "Jutchum Sogui",
+              "pasta": "1-O1Wg80n299gDV_4ocF4ySHSdRX67rmo",
+              "descricao": "",
+              "midia": []
+            },
+            {
+              "ordem": 4,
+              "nome": "Ap Kubi Sogui",
+              "pasta": "13ihV1hIsYjCcbp747N6btK92Ny4ivbxi",
+              "descricao": "",
+              "midia": []
+            }
+          ]
+        },
+        {
+          "ordem": 2,
+          "nome": "SonKiSull",
+          "subtitulo": "Técnica de mãos",
+          "pasta": "164YjGzyzF19xiFxvyTe2VfOljileJbSI",
+          "descricao": "",
+          "midia": [],
+          "movimentos": [
+            {
+              "ordem": 1,
+              "nome": "Are Maki",
+              "pasta": "16snzYW_X1brinQ2miZgG0-NBBZV81Bye",
+              "descricao": "",
+              "midia": []
+            },
+            {
+              "ordem": 2,
+              "nome": "Momtong Maki",
+              "pasta": "1d6rBFiXl5R3gczf2hOZhOOHz-fSQKi3R",
+              "descricao": "",
+              "midia": []
+            },
+            {
+              "ordem": 3,
+              "nome": "Olgul Maki",
+              "pasta": "1tVC0nFqIgI5E0GfpryhH7LnVQH_5qH0j",
+              "descricao": "",
+              "midia": []
+            },
+            {
+              "ordem": 4,
+              "nome": "Are Dirugui",
+              "pasta": "1OWx8FnJiJTIxGnzgnancqtdGE_3sCO_R",
+              "descricao": "",
+              "midia": []
+            },
+            {
+              "ordem": 5,
+              "nome": "Momtong Dirugui",
+              "pasta": "1Xuz4uzPQMM5ia03-ixgnbNzB77G0Qssn",
+              "descricao": "",
+              "midia": []
+            },
+            {
+              "ordem": 6,
+              "nome": "Olgul Dirugui",
+              "pasta": "1XV5DhCgTJGvr0SqTGYu2UtOoLk7KDOAR",
+              "descricao": "",
+              "midia": []
+            },
+            {
+              "ordem": 7,
+              "nome": "Dubon Dirugui (em Jutchum Sogui)",
+              "pasta": "1baLHMFmT5-zdZb28vygtF30ZS11Ra2R1",
+              "descricao": "",
+              "midia": []
+            },
+            {
+              "ordem": 8,
+              "nome": "Sebon Dirugui (em Jutchum Sogui)",
+              "pasta": "1mUdjkSFnnKQP2PWZsGnjqxEuzV3thlG3",
+              "descricao": "",
+              "midia": []
+            }
+          ]
+        },
+        {
+          "ordem": 3,
+          "nome": "BalKiSull",
+          "subtitulo": "Técnica de pé",
+          "pasta": "1tjrSdPNl9JTD6JiNt3o5cgxrf2l9Qma_",
+          "descricao": "",
+          "midia": [],
+          "movimentos": [
+            {
+              "ordem": 1,
+              "nome": "Ap Tcha Oligui",
+              "pasta": "1dtrr9hi9KILC0OC0ZaIkWQfT2WaAt-ou",
+              "descricao": "",
+              "midia": []
+            },
+            {
+              "ordem": 2,
+              "nome": "Ap Tchagui",
+              "pasta": "1riffEJXiTF8g1GAxgOyMrdAK6NemVyho",
+              "descricao": "",
+              "midia": []
+            },
+            {
+              "ordem": 3,
+              "nome": "Pakat Tchagui",
+              "pasta": "1C1Qx9o7R-j_0RgX3duJWJzNyhrB68hdO",
+              "descricao": "",
+              "midia": []
+            },
+            {
+              "ordem": 4,
+              "nome": "An Tchagui",
+              "pasta": "1PdPaRuskMk4clDXjvqbn4mSrMvsYXH89",
+              "descricao": "",
+              "midia": []
+            },
+            {
+              "ordem": 5,
+              "nome": "Tolho Tchagui",
+              "pasta": "1_hAbuEyAMK87XIbam3f8MLm1iL6ujK3K",
+              "descricao": "",
+              "midia": []
+            },
+            {
+              "ordem": 6,
+              "nome": "Tuio Ap Tchagui",
+              "pasta": "1jTLtRg0VaEgJyCw7Yx09Tnm1J5qAjWG5",
+              "descricao": "",
+              "midia": []
+            }
+          ]
+        },
+        {
+          "ordem": 4,
+          "nome": "Poomsae",
+          "subtitulo": "",
+          "pasta": "1VSAKrHQYduYiPs6bQd4FrdIBAQudMva_",
+          "descricao": "",
+          "midia": [],
+          "movimentos": [
+            {
+              "ordem": 1,
+              "nome": "Saju Dirugui",
+              "pasta": "1fFjIFCgVCGsrxl0CYzfah5o4WJ_f7HOO",
+              "descricao": "",
+              "midia": []
+            },
+            {
+              "ordem": 2,
+              "nome": "Saju Ap Tchagui",
+              "pasta": "1pcb908IfJRQCI6F686-YjsLgI56SxdyO",
+              "descricao": "",
+              "midia": []
+            }
+          ]
+        },
+        {
+          "ordem": 6,
+          "nome": "Iron",
+          "subtitulo": "Teoria",
+          "pasta": "1RL1HyfL5n8SauM_Ud_P1IweAp9-itQXl",
+          "descricao": "",
+          "midia": [],
+          "movimentos": []
+        },
+        {
+          "ordem": 7,
+          "nome": "Kuryong",
+          "subtitulo": "Comandos",
+          "pasta": "14ug91-kck24m4TAchaR4B3xM0rRhD3RZ",
+          "descricao": "",
+          "midia": [],
+          "movimentos": []
+        }
+      ]
+    },
+    {
+      "ordem": 2,
+      "nome": "Faixa Branca com Amarela",
+      "gub": "9º Gub",
+      "pasta": "1W_bleALX2Ti0U2iSXfcevHaoGVJmG8VE",
+      "categorias": [
+        {
+          "ordem": 1,
+          "nome": "Sogui",
+          "subtitulo": "Base",
+          "pasta": "1vwVVP1Co9K_dq0wm1hRWm32Fa8Qfute8",
+          "descricao": "",
+          "midia": [],
+          "movimentos": [
+            {
+              "ordem": 1,
+              "nome": "Ap Sogui",
+              "pasta": "1cMCKE3-_HqDS1cZ9CqCF3hAkmS9gYXrc",
+              "descricao": "",
+              "midia": []
+            }
+          ]
+        },
+        {
+          "ordem": 2,
+          "nome": "SonKiSull",
+          "subtitulo": "Técnica de mãos",
+          "pasta": "19sfKZWwkINPVFr4GPcsEDFA5Zs1LoO8r",
+          "descricao": "",
+          "midia": [],
+          "movimentos": [
+            {
+              "ordem": 1,
+              "nome": "Momtong Pakat Maki",
+              "pasta": "1JQC03XuVuiEUrBJRJyrS8iMPWx7PUsVP",
+              "descricao": "",
+              "midia": []
+            },
+            {
+              "ordem": 2,
+              "nome": "Olgul Pakat Maki",
+              "pasta": "1e2sozZditvuI9SYrdGdpskMU7zqmfgtv",
+              "descricao": "",
+              "midia": []
+            },
+            {
+              "ordem": 3,
+              "nome": "An Palmok Momtong Pakat Maki",
+              "pasta": "1SLRoZw9Q_hsn5bUQjt1fz3XtSy94o7K0",
+              "descricao": "",
+              "midia": []
+            },
+            {
+              "ordem": 4,
+              "nome": "An Palmok Olgul Pakat Maki",
+              "pasta": "1_x_oaTHZ70VECLsojYNMFxoMmaCr7EvA",
+              "descricao": "",
+              "midia": []
+            },
+            {
+              "ordem": 5,
+              "nome": "Dung Jumok Olgul Ap Tchigui",
+              "pasta": "1r_OBqPvteCDtx0P4q_wXnuvulGGa_OXt",
+              "descricao": "",
+              "midia": []
+            },
+            {
+              "ordem": 6,
+              "nome": "Dung Jumok Olgul Pakat Tchigui",
+              "pasta": "1h3vVP6rNg3iDptsc3hfmDyBPFLV96-GU",
+              "descricao": "",
+              "midia": []
+            },
+            {
+              "ordem": 7,
+              "nome": "Tora Dung Jumog Olgul Pakat Tchigui",
+              "pasta": "13LaTgANxj6eH2LlsTcAxKo-Xw1YBUcOu",
+              "descricao": "",
+              "midia": []
+            },
+            {
+              "ordem": 8,
+              "nome": "Momtong Jetchio Dirugui",
+              "pasta": "1OUp9mBMqvqD3vesIfVXkbWNVZDIQ7CcK",
+              "descricao": "",
+              "midia": []
+            },
+            {
+              "ordem": 9,
+              "nome": "Momtong Seuo Dirugui",
+              "pasta": "1oQPs2tghsvgo4rHpTuZQXgItJH9MZWfq",
+              "descricao": "",
+              "midia": []
+            }
+          ]
+        },
+        {
+          "ordem": 3,
+          "nome": "BalKiSull",
+          "subtitulo": "Técnica de pé",
+          "pasta": "1sHxEqKnBpSiM_yjvCFVLpFb0UwlFqrRb",
+          "descricao": "",
+          "midia": [],
+          "movimentos": [
+            {
+              "ordem": 1,
+              "nome": "Yop Tcha Oligui",
+              "pasta": "1iiZVEED6DMGIBZ-oe2TW_Pib7U9S3NkQ",
+              "descricao": "",
+              "midia": []
+            },
+            {
+              "ordem": 2,
+              "nome": "Miro Tchagui",
+              "pasta": "1zRM8iJNBATLp9-Vxg4btzZeoMxP_69uh",
+              "descricao": "",
+              "midia": []
+            },
+            {
+              "ordem": 3,
+              "nome": "Nerio An Tchagui",
+              "pasta": "1DbsQgF0GT5DkyVg_DYDpGUCi5kA82atS",
+              "descricao": "",
+              "midia": []
+            },
+            {
+              "ordem": 4,
+              "nome": "Nerio Pakat Tchagui",
+              "pasta": "1SqbwoVNv16IJuDROa9xlaB2jQ0TQ6j3c",
+              "descricao": "",
+              "midia": []
+            },
+            {
+              "ordem": 5,
+              "nome": "Tuio Miro Tchagui",
+              "pasta": "1Chf3dZalBVlGl5OvaIg6xW5X3obQlvff",
+              "descricao": "",
+              "midia": []
+            }
+          ]
+        },
+        {
+          "ordem": 4,
+          "nome": "Poomsae",
+          "subtitulo": "",
+          "pasta": "1nDmCMQ5dzW227iCWvQhPPR6Kg5gSyflX",
+          "descricao": "",
+          "midia": [],
+          "movimentos": [
+            {
+              "ordem": 1,
+              "nome": "Saju Dirugui",
+              "pasta": "12kFUGIS8TZ7TmzQerYjRpX69DdvElXag",
+              "descricao": "",
+              "midia": []
+            }
+          ]
+        },
+        {
+          "ordem": 5,
+          "nome": "Matcho Kiorugui",
+          "subtitulo": "",
+          "pasta": "1jcTOoDpBWzzpo0DQo2cmby0MAZS49N7W",
+          "descricao": "",
+          "midia": [],
+          "movimentos": [
+            {
+              "ordem": 1,
+              "nome": "Sebon Kiorugui (nº 01 a 05)",
+              "pasta": "18ErpVhack99rA6zUOUTC8JuoHYrgFFEy",
+              "descricao": "",
+              "midia": []
+            }
+          ]
+        },
+        {
+          "ordem": 6,
+          "nome": "Iron",
+          "subtitulo": "Teoria",
+          "pasta": "1n2RVH6UsH5E1nplwoklVxG_0zx3zGwCI",
+          "descricao": "",
+          "midia": [],
+          "movimentos": []
+        }
+      ]
+    },
+    {
+      "ordem": 3,
+      "nome": "Faixa Amarela",
+      "gub": "8º Gub",
+      "pasta": "1J7Uiay0rH3m1yRwVYOFvzuGrxlKfUTsK",
+      "categorias": [
+        {
+          "ordem": 1,
+          "nome": "Sogui",
+          "subtitulo": "Base",
+          "pasta": "1aeDN_Ez6e-X2wYSw2XDdnSf_EweucmFZ",
+          "descricao": "",
+          "midia": [],
+          "movimentos": [
+            {
+              "ordem": 1,
+              "nome": "Tuit Kubi Sogui",
+              "pasta": "1eGPH9jUeYCmD0lsriFyiq1SNH8Cx1VZa",
+              "descricao": "",
+              "midia": []
+            },
+            {
+              "ordem": 2,
+              "nome": "Uen Sogui",
+              "pasta": "1bbLEwsVGEzkW5s4Vn_trUa1NwFQ7kffN",
+              "descricao": "",
+              "midia": []
+            },
+            {
+              "ordem": 3,
+              "nome": "Orun Sogui",
+              "pasta": "1VNl7F2QmbyhAOxyLhTlTaCgIhyCR7Xpj",
+              "descricao": "",
+              "midia": []
+            }
+          ]
+        },
+        {
+          "ordem": 2,
+          "nome": "SonKiSull",
+          "subtitulo": "Técnica de mãos",
+          "pasta": "1EcgBl01-2ZNEJVhJRPV2Vp1O0k6iT_aP",
+          "descricao": "",
+          "midia": [],
+          "movimentos": [
+            {
+              "ordem": 1,
+              "nome": "Hansonnal Are Maki",
+              "pasta": "1r5DayjXnFoDv6DdY_SdeKblyNkoVIvXr",
+              "descricao": "",
+              "midia": []
+            },
+            {
+              "ordem": 2,
+              "nome": "Hansonnal Montong An Maki",
+              "pasta": "18fO7hGKmb31gQzhvjC2x61SAQyzlxSlG",
+              "descricao": "",
+              "midia": []
+            },
+            {
+              "ordem": 3,
+              "nome": "Hansonnal Olgul Maki",
+              "pasta": "1oCiggKGcaotZdcDGsVV6AZMg9sZEpyYI",
+              "descricao": "",
+              "midia": []
+            },
+            {
+              "ordem": 4,
+              "nome": "Hansonnal Montong Pakat Maki",
+              "pasta": "1fIqN6kquPoSm7kwGHbjOnIdkR5C6WV3q",
+              "descricao": "",
+              "midia": []
+            },
+            {
+              "ordem": 5,
+              "nome": "Hansonal Olgul Pakat Maki",
+              "pasta": "1351SbXOrvE1wNwinItChQq30nNpd_Wa4",
+              "descricao": "",
+              "midia": []
+            },
+            {
+              "ordem": 6,
+              "nome": "Hansonnal Montong An Tchigui",
+              "pasta": "1Pk1htohqN6hpLsTYPxXugLtvQOG_OA5e",
+              "descricao": "",
+              "midia": []
+            },
+            {
+              "ordem": 7,
+              "nome": "Hansonnal Mok Tchigui",
+              "pasta": "1KtytFW3ab91NP31vvsaSRispOr9p0nxz",
+              "descricao": "",
+              "midia": []
+            },
+            {
+              "ordem": 8,
+              "nome": "Hansonnal Olgul An Tchigui",
+              "pasta": "12jHMj1WQbYKYAYoZzEnVhP5m8xd273Xd",
+              "descricao": "",
+              "midia": []
+            },
+            {
+              "ordem": 9,
+              "nome": "Hansonnal Montong Pakat Tchigui",
+              "pasta": "1-mOvTO31k2DmJzQezssRNllsRJpL2UbF",
+              "descricao": "",
+              "midia": []
+            },
+            {
+              "ordem": 10,
+              "nome": "Hansonnal Mok Pakat Tchigui",
+              "pasta": "1k-nUJRILpTGWffWPUKpBMtEzol9Ntzic",
+              "descricao": "",
+              "midia": []
+            },
+            {
+              "ordem": 11,
+              "nome": "Hansonnal Olgul Pakat Tchigui",
+              "pasta": "1GYeWPfSqOB7d8HrORW7WyepNqDqN0Tj9",
+              "descricao": "",
+              "midia": []
+            },
+            {
+              "ordem": 12,
+              "nome": "Hansonnal Olgul Ap Tchigui",
+              "pasta": "1YNuoRPHUqJggK1ktMJTDaMIgBs4cVzSm",
+              "descricao": "",
+              "midia": []
+            },
+            {
+              "ordem": 13,
+              "nome": "Hansonnal Nerio Tchigui",
+              "pasta": "14dRY-3sN9Eslt1Mew2LzgSGekrKqpm2p",
+              "descricao": "",
+              "midia": []
+            }
+          ]
+        },
+        {
+          "ordem": 3,
+          "nome": "BalKiSull",
+          "subtitulo": "Técnica de pé",
+          "pasta": "1JzBONfpuvxG1CBkW5nnqIz8ZNMbh_5__",
+          "descricao": "",
+          "midia": [],
+          "movimentos": [
+            {
+              "ordem": 1,
+              "nome": "Tuit Tcha Oligui",
+              "pasta": "14ee2cTVO2Io12Rol--WApiAcyJYs-enT",
+              "descricao": "",
+              "midia": []
+            },
+            {
+              "ordem": 2,
+              "nome": "Yop Tchagui",
+              "pasta": "18ifPBzw65dyQoRbSszJoiQu0ct3lb3CK",
+              "descricao": "",
+              "midia": []
+            },
+            {
+              "ordem": 3,
+              "nome": "Bandal Tchagui",
+              "pasta": "1-JRHbW8q5uLp6gsbccEmHao5xTgp57jW",
+              "descricao": "",
+              "midia": []
+            },
+            {
+              "ordem": 4,
+              "nome": "Tuit Tchagui",
+              "pasta": "1PNUdiNhhrLqOu2Qn_3-TQ2xzBzumdpOa",
+              "descricao": "",
+              "midia": []
+            },
+            {
+              "ordem": 5,
+              "nome": "Tuio Yop Tchagui",
+              "pasta": "1i4FZMrHbA_oc3zuIqj-Y2UkB74xru-uF",
+              "descricao": "",
+              "midia": []
+            }
+          ]
+        },
+        {
+          "ordem": 4,
+          "nome": "Poomsae",
+          "subtitulo": "",
+          "pasta": "1VP4XZsQrYOypaRGQAQ2dpz5Mc5eX2scU",
+          "descricao": "",
+          "midia": [],
+          "movimentos": [
+            {
+              "ordem": 1,
+              "nome": "TaeGuk Il Jang",
+              "pasta": "1xridy7mhjub2cl9Qu5tnInHRTs2mEbOU",
+              "descricao": "",
+              "midia": []
+            }
+          ]
+        },
+        {
+          "ordem": 5,
+          "nome": "Matcho Kiorugui",
+          "subtitulo": "",
+          "pasta": "1HKsgi0JSy3IaWYsy3KVw1aBlNpIp77br",
+          "descricao": "",
+          "midia": [],
+          "movimentos": [
+            {
+              "ordem": 1,
+              "nome": "Sebon Kiorugui (nº 06 a 15)",
+              "pasta": "1dl8I_3zqDbIs58TOgKaUBwjiuCqFu_fx",
+              "descricao": "",
+              "midia": []
+            }
+          ]
+        },
+        {
+          "ordem": 6,
+          "nome": "Iron",
+          "subtitulo": "Teoria",
+          "pasta": "1yLpanHvHTP2S2p0SngaPIKmX1niALufU",
+          "descricao": "",
+          "midia": [],
+          "movimentos": []
+        }
+      ]
+    },
+    {
+      "ordem": 4,
+      "nome": "Faixa Amarela com Verde",
+      "gub": "7º Gub",
+      "pasta": "1zxLpPltfo0buA8AAoaqB_i4JQv-wlpPC",
+      "categorias": [
+        {
+          "ordem": 1,
+          "nome": "Sogui",
+          "subtitulo": "Base",
+          "pasta": "1gk7Gvul-0BiWeJyblOGGjhoTnXfIPx8_",
+          "descricao": "",
+          "midia": [],
+          "movimentos": [
+            {
+              "ordem": 1,
+              "nome": "Natchuo Sogui",
+              "pasta": "1h_L-rDSXYGmqhCm0sznD5miUOxXmZLFU",
+              "descricao": "",
+              "midia": []
+            }
+          ]
+        },
+        {
+          "ordem": 2,
+          "nome": "SonKiSull",
+          "subtitulo": "Técnica de mãos",
+          "pasta": "1GjwwgTGp2MhjXVZe0NucTS3XHzDEXWl9",
+          "descricao": "",
+          "midia": [],
+          "movimentos": [
+            {
+              "ordem": 1,
+              "nome": "Hansonnaldung Are Maki",
+              "pasta": "1yRxvSOhqJJSNpLcldvQIIAgJCP5mgj-m",
+              "descricao": "",
+              "midia": []
+            },
+            {
+              "ordem": 2,
+              "nome": "Hansonnaldung Montong Maki",
+              "pasta": "1KzHz5OPW2DZ_Pvf4zPpbBgnj4jihF3vj",
+              "descricao": "",
+              "midia": []
+            },
+            {
+              "ordem": 3,
+              "nome": "Hansonnaldung Montong An Tchigui",
+              "pasta": "1ALmhChGnOhPfFvp0GJdRj5fb5lQADLJn",
+              "descricao": "",
+              "midia": []
+            },
+            {
+              "ordem": 4,
+              "nome": "Hansonnaldung Olgul An Tchigui",
+              "pasta": "1_F4lag2f24JzgkxmiQV0ajyGIRP9l2bq",
+              "descricao": "",
+              "midia": []
+            },
+            {
+              "ordem": 5,
+              "nome": "Hansonnaldung Nerio Tchigui",
+              "pasta": "1I-QBpY9iGJwoWBpcr5zZXMHWts9HEZf8",
+              "descricao": "",
+              "midia": []
+            },
+            {
+              "ordem": 6,
+              "nome": "Pion Sonkut Opo Tchirugui",
+              "pasta": "1YW1Xprvetr1asGhI7r5B50vWThLiDYY1",
+              "descricao": "",
+              "midia": []
+            },
+            {
+              "ordem": 7,
+              "nome": "Pion Sonkut Seuo Tchirugui",
+              "pasta": "1MI5zw0Jw9ZgXqabVmk1mGYFHf4NFIAPr",
+              "descricao": "",
+              "midia": []
+            },
+            {
+              "ordem": 8,
+              "nome": "Pion Sonkut Jetchio Tchirugui",
+              "pasta": "14jdJ0bdD66W4-ME29b29YeZjahoIPTtM",
+              "descricao": "",
+              "midia": []
+            },
+            {
+              "ordem": 9,
+              "nome": "Kaui Sonkut Tchirugui",
+              "pasta": "12XxjtDwwEv9CgMSNp9NUvsgXABTmmx2J",
+              "descricao": "",
+              "midia": []
+            },
+            {
+              "ordem": 10,
+              "nome": "Hansonkut Tchirugui",
+              "pasta": "1WTj8LytubyKIPByWiYU8X9sW1FKl73yG",
+              "descricao": "",
+              "midia": []
+            }
+          ]
+        },
+        {
+          "ordem": 3,
+          "nome": "BalKiSull",
+          "subtitulo": "Técnica de pé",
+          "pasta": "1sEvtv3EpYMMXtH7dLEskfpM302VpRxZq",
+          "descricao": "",
+          "midia": [],
+          "movimentos": [
+            {
+              "ordem": 1,
+              "nome": "Ruryo Tchagui",
+              "pasta": "1QDDMkkzyVCOyVuD90R5eM5YWFNvAWeLS",
+              "descricao": "",
+              "midia": []
+            },
+            {
+              "ordem": 2,
+              "nome": "Dubal Tchagui",
+              "pasta": "1-zXXOIZcedLGS_yFKC8hiou-gmX3I-5h",
+              "descricao": "",
+              "midia": []
+            },
+            {
+              "ordem": 3,
+              "nome": "Nerio Ap Tchagui",
+              "pasta": "1eD7lGejlgP7fL-rsvlhEDpRpDZm-cusy",
+              "descricao": "",
+              "midia": []
+            },
+            {
+              "ordem": 4,
+              "nome": "Tuio Dolho Tchagui",
+              "pasta": "1OiMW_UaxLV8CxcwrnqGRlwpt4Tlxe1N-",
+              "descricao": "",
+              "midia": []
+            }
+          ]
+        },
+        {
+          "ordem": 4,
+          "nome": "Poomsae",
+          "subtitulo": "",
+          "pasta": "13Tllg0Z04WuFiTUAsZE8mXCi2NuH3KOS",
+          "descricao": "",
+          "midia": [],
+          "movimentos": [
+            {
+              "ordem": 1,
+              "nome": "TaeGuk I Jang",
+              "pasta": "1YpbXyLcJ2e0s_epbd0GnvzBztyRn1YGC",
+              "descricao": "",
+              "midia": []
+            }
+          ]
+        },
+        {
+          "ordem": 5,
+          "nome": "Matcho Kiorugui",
+          "subtitulo": "",
+          "pasta": "16y7YoAzxGO2WMOwcZvqfNN5RopjxxLs9",
+          "descricao": "",
+          "midia": [],
+          "movimentos": [
+            {
+              "ordem": 1,
+              "nome": "Sebon Kiorugui (nº 16 a 30)",
+              "pasta": "1Psovz2YI8b6VCS-pp5XjtvWMvrb6PCe0",
+              "descricao": "",
+              "midia": []
+            }
+          ]
+        },
+        {
+          "ordem": 6,
+          "nome": "Iron",
+          "subtitulo": "Teoria",
+          "pasta": "1mF8ZfEMgmHYAFI4rsg3Bzl4eyVbrxRR8",
+          "descricao": "",
+          "midia": [],
+          "movimentos": []
+        }
+      ]
+    },
+    {
+      "ordem": 5,
+      "nome": "Faixa Verde",
+      "gub": "6º Gub",
+      "pasta": "1ov8ZOq1XkuyoUBufwnXGp3lNPYsvlxZz",
+      "categorias": [
+        {
+          "ordem": 1,
+          "nome": "Sogui",
+          "subtitulo": "Base",
+          "pasta": "1T8GSRLkgV83a5TTuG8_MgawvdKGrnRlT",
+          "descricao": "",
+          "midia": [],
+          "movimentos": [
+            {
+              "ordem": 1,
+              "nome": "Antchon Jutchum Sogui",
+              "pasta": "11Mkry-ivJo6FxSb1jgUHKGKWBvGmzCC_",
+              "descricao": "",
+              "midia": []
+            }
+          ]
+        },
+        {
+          "ordem": 2,
+          "nome": "SonKiSull",
+          "subtitulo": "Técnica de mãos",
+          "pasta": "1PotoMnBJsCj1QRXSbHT7I0A405n2DTJZ",
+          "descricao": "",
+          "midia": [],
+          "movimentos": [
+            {
+              "ordem": 1,
+              "nome": "Are Retchio Maki",
+              "pasta": "1JD_X6cY7yw4wgxwduTzVPi5Q9ACw1Gy3",
+              "descricao": "",
+              "midia": []
+            },
+            {
+              "ordem": 2,
+              "nome": "Pakat Palmok Montong Retchio Maki",
+              "pasta": "1sP4l4mfRjayUiyBzLxp_bjP2mYlJ_Sx3",
+              "descricao": "",
+              "midia": []
+            },
+            {
+              "ordem": 3,
+              "nome": "An Palmok Montong Retchio Maki",
+              "pasta": "1AbCUjYCExUVLUso1hknm2G20MDTOU63-",
+              "descricao": "",
+              "midia": []
+            },
+            {
+              "ordem": 4,
+              "nome": "Pakat Palmok Olgul Retchio Maki",
+              "pasta": "1-mGgGAkeMblvrbap2mRkz-Aj53MKjtcx",
+              "descricao": "",
+              "midia": []
+            },
+            {
+              "ordem": 5,
+              "nome": "An Palmok Olgul Retchio Maki",
+              "pasta": "1dkJV-HvTGPc2PKBsHH7nq4qw0TYHMNhC",
+              "descricao": "",
+              "midia": []
+            },
+            {
+              "ordem": 6,
+              "nome": "Are Kodro Maki",
+              "pasta": "1FHA-P6Fbnb4g7W5nHy5asRbqaRyDT_5b",
+              "descricao": "",
+              "midia": []
+            },
+            {
+              "ordem": 7,
+              "nome": "Pakat Palmok Montong Kodro Maki",
+              "pasta": "1-uQ-QAOhmFuPRz2kM2RuRH8aoZZ4Eyvn",
+              "descricao": "",
+              "midia": []
+            },
+            {
+              "ordem": 8,
+              "nome": "An Palmok Montong Kodro Maki",
+              "pasta": "1OvDm_QqgCxIjKD6-QA_zhoYobpZXvdNh",
+              "descricao": "",
+              "midia": []
+            },
+            {
+              "ordem": 9,
+              "nome": "Are Otkoro Maki",
+              "pasta": "1aVyDP-Q3S1gYSec_OK8UtkEt8L-t0O1M",
+              "descricao": "",
+              "midia": []
+            },
+            {
+              "ordem": 10,
+              "nome": "Olgul Otkoro Maki",
+              "pasta": "1l6GrkBsNjyqxQdLN3jTSTCse67D1noEY",
+              "descricao": "",
+              "midia": []
+            },
+            {
+              "ordem": 11,
+              "nome": "Dung Jumok Olgul Kodro Ap Tchigui",
+              "pasta": "1kqx3hwfKZ62_ZKc0av0HHTXvI8E8OqQf",
+              "descricao": "",
+              "midia": []
+            },
+            {
+              "ordem": 12,
+              "nome": "Du Jumok Olgul Dirugui",
+              "pasta": "19XjrV6ELohQPPwkINhVwL4RpoWGY3kLK",
+              "descricao": "",
+              "midia": []
+            },
+            {
+              "ordem": 13,
+              "nome": "Du Jumok Olgul Seuo Dirugui",
+              "pasta": "1-mgqxiPSdNaa0-WdrU7UhWtcbQPV-sAz",
+              "descricao": "",
+              "midia": []
+            },
+            {
+              "ordem": 14,
+              "nome": "Du Jumok Montong Seuo Dirugui",
+              "pasta": "1RVErsfy995L9E3di41FERk7PeFj5v3p-",
+              "descricao": "",
+              "midia": []
+            },
+            {
+              "ordem": 15,
+              "nome": "Du Jumok Montong Jetchio Dirugui",
+              "pasta": "1pGJ10dHjVjRAs75mkI0555PHJVNEIxnv",
+              "descricao": "",
+              "midia": []
+            }
+          ]
+        },
+        {
+          "ordem": 3,
+          "nome": "BalKiSull",
+          "subtitulo": "Técnica de pé",
+          "pasta": "11W94kP61-wqF_udmDnwF3UYmrXRkyQRG",
+          "descricao": "",
+          "midia": [],
+          "movimentos": [
+            {
+              "ordem": 1,
+              "nome": "Mondolho Yop Tchagui",
+              "pasta": "1pJGPaDVuMl9TTyjRI9YS5bRKzYKbvkYj",
+              "descricao": "",
+              "midia": []
+            },
+            {
+              "ordem": 2,
+              "nome": "Mondolho Pakat Tchagui",
+              "pasta": "1P2Uvb69dr5W2RiIO8BiDMUfxlOq1qYqL",
+              "descricao": "",
+              "midia": []
+            },
+            {
+              "ordem": 3,
+              "nome": "Podo Ap Tchagui",
+              "pasta": "1epuVCOSMj5AmZosFaSJbo14EL5GVeXn8",
+              "descricao": "",
+              "midia": []
+            },
+            {
+              "ordem": 4,
+              "nome": "Podo Yop Tchagui",
+              "pasta": "1auH8Iv6Z0zKkcjXIVWG6hhps3SvZZFod",
+              "descricao": "",
+              "midia": []
+            },
+            {
+              "ordem": 5,
+              "nome": "Tuio Yop Tchago Bande Dirugui",
+              "pasta": "1NlJcfAV1MIqmQu-TQHdavAWZeYGmuOKw",
+              "descricao": "",
+              "midia": []
+            }
+          ]
+        },
+        {
+          "ordem": 4,
+          "nome": "Poomsae",
+          "subtitulo": "",
+          "pasta": "1u8hbo358an_MnvnH_nOqxovldgDP8Z3s",
+          "descricao": "",
+          "midia": [],
+          "movimentos": [
+            {
+              "ordem": 1,
+              "nome": "TaeGuk Sam Jang",
+              "pasta": "1aEbXCgqC9VgqCKNLOW2Rq-7QipSLu7yp",
+              "descricao": "",
+              "midia": []
+            }
+          ]
+        },
+        {
+          "ordem": 5,
+          "nome": "Matcho Kiorugui",
+          "subtitulo": "",
+          "pasta": "1v1YKkSNDSHvRgWlzPfUFJuuQAMKfYylT",
+          "descricao": "",
+          "midia": [],
+          "movimentos": [
+            {
+              "ordem": 1,
+              "nome": "Dubon Kiorugui (nº 01 a 04)",
+              "pasta": "1SnUXSnd9hnuHo8zlnaDlWJg3Fyji8xa_",
+              "descricao": "",
+              "midia": []
+            }
+          ]
+        },
+        {
+          "ordem": 6,
+          "nome": "Iron",
+          "subtitulo": "Teoria",
+          "pasta": "1GN98MGjgoNEoFD6uLn2XWfcsXcZT37YT",
+          "descricao": "",
+          "midia": [],
+          "movimentos": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Taekwondo · Currículo de Graduação</title>
+<meta name="description" content="Apostila online do currículo de graduação de Taekwondo: bases, técnicas de mão e de pé, poomsae, kiorugui e teoria, faixa por faixa, com fotos e vídeos.">
+<meta name="theme-color" content="#14110f">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><circle cx='32' cy='32' r='30' fill='%23f6f1e7'/><path d='M32 2a30 30 0 0 1 0 60a15 15 0 0 1 0-30a15 15 0 0 0 0-30z' fill='%23c8102e'/><path d='M32 62a30 30 0 0 1 0-60a15 15 0 0 1 0 30a15 15 0 0 0 0 30z' fill='%23003478'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --papel:#f6f1e7; --papel2:#ede6d8; --tinta:#14110f; --tinta2:#5b534a; --linha:#d9d0bf;
+  --vermelho:#c8102e; --azul:#003478;
+  --faixa:#ffffff; --faixa2:#ffffff;
+  --raio:14px;
+}
+*{box-sizing:border-box}
+html{scroll-padding-top:150px}
+body{margin:0;background:var(--papel);color:var(--tinta);font:16px/1.5 "Source Sans 3",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.cond{font-family:"Barlow Condensed",system-ui,sans-serif;letter-spacing:.01em}
+button,input{font:inherit;color:inherit}
+a{color:var(--azul)}
+
+/* Cabeçalho */
+header.topo{background:var(--tinta);color:var(--papel);padding:28px 20px 22px;position:relative;overflow:hidden}
+header.topo::after{content:"";position:absolute;right:-70px;top:-70px;width:170px;height:170px;border-radius:50%;
+  background:conic-gradient(from 90deg,var(--vermelho) 0 50%,var(--azul) 50% 100%);opacity:.9}
+.topo .rotulo{font-size:.8rem;text-transform:uppercase;letter-spacing:.18em;color:#c9bfae;margin:0 0 4px}
+.topo h1{font-size:clamp(2.2rem,8vw,3.6rem);line-height:.95;margin:0;max-width:12ch;position:relative;z-index:1}
+.topo p.sub{margin:10px 0 0;color:#d8cfbf;max-width:46ch;position:relative;z-index:1}
+
+/* Barra fixa */
+.barra{position:sticky;top:0;z-index:20;background:rgba(246,241,231,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--linha)}
+.faixas{display:flex;gap:8px;overflow-x:auto;padding:12px 16px 8px;scrollbar-width:none}
+.faixas::-webkit-scrollbar{display:none}
+.chip{flex:0 0 auto;display:flex;align-items:center;gap:8px;border:1.5px solid var(--linha);background:#fff;border-radius:999px;padding:6px 14px 6px 8px;cursor:pointer;white-space:nowrap}
+.chip .cor{width:30px;height:12px;border-radius:3px;border:1px solid #0003;background:linear-gradient(90deg,var(--c1) 50%,var(--c2) 50%)}
+.chip .gub{font-family:"Barlow Condensed";font-weight:700;font-size:1.05rem}
+.chip small{color:var(--tinta2)}
+.chip[aria-pressed="true"]{background:var(--tinta);color:var(--papel);border-color:var(--tinta)}
+.chip[aria-pressed="true"] small{color:#c9bfae}
+.ferramentas{display:flex;gap:8px;padding:0 16px 12px;align-items:center}
+.busca{flex:1;min-width:0;border:1.5px solid var(--linha);background:#fff;border-radius:10px;padding:9px 12px}
+.busca:focus{outline:2px solid var(--azul);outline-offset:1px}
+.estudo{border:1.5px solid var(--tinta);background:transparent;border-radius:10px;padding:9px 12px;cursor:pointer;white-space:nowrap;font-weight:600}
+.estudo[aria-pressed="true"]{background:var(--vermelho);border-color:var(--vermelho);color:#fff}
+
+main{max-width:1100px;margin:0 auto;padding:8px 16px 60px}
+
+/* Faixa */
+.faixa-cab{display:flex;align-items:center;gap:14px;margin:26px 0 6px}
+.faixa-cab .tira{width:64px;height:22px;border-radius:4px;border:1px solid #0003;flex:0 0 auto;
+  background:linear-gradient(90deg,var(--c1) 50%,var(--c2) 50%);box-shadow:inset 0 -3px 0 #0001}
+.faixa-cab h2{font-size:2rem;margin:0;line-height:1}
+.faixa-cab .gub{color:var(--vermelho);font-weight:700}
+.resumo{color:var(--tinta2);margin:0 0 8px}
+
+/* Categoria */
+.cat{margin-top:28px}
+.cat h3{font-size:1.45rem;margin:0;display:flex;align-items:baseline;gap:10px;border-bottom:2px solid var(--tinta);padding-bottom:4px}
+.cat h3 .n{color:var(--vermelho)}
+.cat h3 small{font-family:"Source Sans 3";font-size:.9rem;color:var(--tinta2);font-weight:400}
+.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;margin-top:14px}
+
+/* Cartão de movimento */
+.mov{background:#fff;border:1px solid var(--linha);border-radius:var(--raio);overflow:hidden;display:flex;flex-direction:column}
+.mov .midia{aspect-ratio:4/3;background:var(--papel2);position:relative;display:flex;align-items:center;justify-content:center}
+.mov .midia img{width:100%;height:100%;object-fit:cover;display:block;cursor:zoom-in}
+.mov .midia iframe{width:100%;height:100%;border:0}
+.mov .midia.sem{aspect-ratio:auto;height:92px}
+.mov .vazio{text-align:center;color:var(--tinta2);font-size:.9rem;padding:16px}
+.mov .vazio .num{display:block;font-family:"Barlow Condensed";font-size:2.2rem;font-weight:700;color:var(--linha);line-height:1}
+.play{position:absolute;inset:0;border:0;background:transparent;cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0}
+.play img{position:absolute;inset:0;cursor:pointer}
+.play span{position:relative;width:64px;height:64px;border-radius:50%;background:rgba(20,17,15,.75);display:flex;align-items:center;justify-content:center}
+.play span::after{content:"";border-left:20px solid #fff;border-top:12px solid transparent;border-bottom:12px solid transparent;margin-left:5px}
+.tipo{position:absolute;top:8px;left:8px;background:rgba(20,17,15,.75);color:#fff;font-size:.72rem;text-transform:uppercase;letter-spacing:.08em;padding:2px 7px;border-radius:5px;pointer-events:none}
+.miniaturas{display:flex;gap:6px;padding:8px 10px 0;overflow-x:auto}
+.miniaturas button{flex:0 0 auto;width:52px;height:40px;border-radius:6px;border:2px solid transparent;padding:0;overflow:hidden;background:var(--papel2);cursor:pointer}
+.miniaturas button[aria-current="true"]{border-color:var(--vermelho)}
+.miniaturas img{width:100%;height:100%;object-fit:cover;display:block}
+.mov .corpo{padding:10px 14px 14px;display:flex;flex-direction:column;gap:6px;flex:1}
+.mov .nome{font-family:"Barlow Condensed";font-weight:600;font-size:1.3rem;line-height:1.1;margin:0}
+.mov .nome .o{color:var(--vermelho);margin-right:6px}
+.mov .onde{font-size:.82rem;color:var(--tinta2)}
+.mov .desc{margin:0;font-size:.95rem;white-space:pre-line}
+.mov .drive{margin-top:auto;font-size:.85rem}
+
+/* Modo estudo: esconde o nome até tocar */
+.estudando .mov .nome-txt,.estudando .mov .desc{filter:blur(7px);user-select:none;transition:filter .2s}
+.estudando .mov .corpo{cursor:pointer}
+.estudando .mov.revelado .nome-txt,.estudando .mov.revelado .desc{filter:none}
+.dica-estudo{display:none;background:var(--tinta);color:var(--papel);border-radius:10px;padding:10px 14px;margin-top:14px}
+.estudando .dica-estudo{display:block}
+
+/* Teoria */
+.teoria{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px;margin-top:14px}
+.bloco{background:#fff;border:1px solid var(--linha);border-radius:var(--raio);padding:14px 16px}
+.bloco h4{font-family:"Barlow Condensed";font-size:1.15rem;margin:0 0 8px}
+.bloco ul,.bloco ol{margin:0;padding-left:20px}
+.bloco table{width:100%;border-collapse:collapse;font-size:.95rem}
+.bloco td{padding:5px 0;border-bottom:1px dashed var(--linha);vertical-align:top}
+.bloco td:first-child{font-weight:600;padding-right:10px}
+
+.nada{padding:40px 0;color:var(--tinta2);text-align:center}
+footer{max-width:1100px;margin:0 auto;padding:20px 16px 40px;color:var(--tinta2);font-size:.85rem;border-top:1px solid var(--linha)}
+
+/* Ampliar foto */
+.zoom{position:fixed;inset:0;background:rgba(10,8,7,.92);z-index:50;display:none;align-items:center;justify-content:center;padding:20px;cursor:zoom-out}
+.zoom.aberto{display:flex}
+.zoom img{max-width:100%;max-height:100%;border-radius:8px}
+</style>
+</head>
+<body>
+<header class="topo">
+  <p class="rotulo">Novo currículo de graduação</p>
+  <h1>Taekwondo, faixa por faixa</h1>
+  <p class="sub" id="sub">Bases, técnicas de mão e de pé, poomsae, kiorugui e teoria, com fotos e vídeos de cada movimento.</p>
+</header>
+
+<div class="barra">
+  <nav class="faixas" id="faixas" aria-label="Escolher faixa"></nav>
+  <div class="ferramentas">
+    <input class="busca" id="busca" type="search" placeholder="Buscar movimento (ex.: Ap Tchagui)" aria-label="Buscar movimento">
+    <button class="estudo" id="estudo" aria-pressed="false" title="Esconde os nomes para você testar a memória">Modo estudo</button>
+  </div>
+</div>
+
+<main id="conteudo"><p class="nada">Carregando…</p></main>
+<footer id="rodape"></footer>
+<div class="zoom" id="zoom" role="dialog" aria-label="Foto ampliada"><img alt=""></div>
+
+<script>
+const CORES = {
+  1: ["#ffffff", "#ffffff"],
+  2: ["#ffffff", "#f2c300"],
+  3: ["#f2c300", "#f2c300"],
+  4: ["#f2c300", "#1f9d55"],
+  5: ["#1f9d55", "#1f9d55"],
+  6: ["#1f9d55", "#1d63c4"],
+  7: ["#1d63c4", "#1d63c4"],
+  8: ["#1d63c4", "#c8102e"],
+  9: ["#c8102e", "#c8102e"],
+  10: ["#c8102e", "#14110f"]
+};
+const estado = { dados: null, teoria: {}, faixa: 1, busca: "", estudo: false };
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const sem = s => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+const cor = n => CORES[n] || ["#ddd", "#ddd"];
+const urlImagem = (id, gif) => gif ? `https://lh3.googleusercontent.com/d/${id}` : `https://lh3.googleusercontent.com/d/${id}=w1000`;
+const urlMini = id => `https://drive.google.com/thumbnail?id=${id}&sz=w400`;
+const urlPasta = id => `https://drive.google.com/drive/folders/${id}`;
+
+async function iniciar() {
+  try {
+    const [d, t] = await Promise.all([
+      fetch("data/movimentos.json", { cache: "no-cache" }).then(r => r.json()),
+      fetch("data/teoria.json", { cache: "no-cache" }).then(r => r.json()).catch(() => ({}))
+    ]);
+    estado.dados = d; estado.teoria = t;
+  } catch (e) {
+    $("#conteudo").innerHTML = `<p class="nada">Não consegui carregar os dados. Abra o site pelo endereço do GitHub Pages, não como arquivo local.</p>`;
+    return;
+  }
+  const h = location.hash.match(/^#faixa-(\d+)/);
+  if (h && estado.dados.faixas.some(f => f.ordem == h[1])) estado.faixa = +h[1];
+  try { estado.estudo = localStorage.getItem("tkd-estudo") === "1"; } catch (e) {}
+  montarChips();
+  aplicarEstudo();
+  desenhar();
+  const total = estado.dados.faixas.reduce((a, f) => a + f.categorias.reduce((b, c) => b + c.movimentos.length, 0), 0);
+  const data = new Date(estado.dados.atualizado_em);
+  $("#rodape").innerHTML = `${total} movimentos em ${estado.dados.faixas.length} faixas · Dados atualizados em ${data.toLocaleDateString("pt-BR")} · <a href="${urlPasta(estado.dados.pasta_raiz)}" target="_blank" rel="noopener">Pasta no Google Drive</a>`;
+}
+
+function montarChips() {
+  $("#faixas").innerHTML = estado.dados.faixas.map(f => {
+    const [c1, c2] = cor(f.ordem);
+    return `<button class="chip" data-faixa="${f.ordem}" style="--c1:${c1};--c2:${c2}" aria-pressed="${f.ordem === estado.faixa}">
+      <span class="cor"></span><span class="gub">${esc(f.gub || f.nome)}</span><small>${esc(f.nome.replace(/^Faixa\s+/i, ""))}</small></button>`;
+  }).join("");
+  $("#faixas").addEventListener("click", e => {
+    const b = e.target.closest(".chip"); if (!b) return;
+    estado.faixa = +b.dataset.faixa; estado.busca = ""; $("#busca").value = "";
+    history.replaceState(null, "", `#faixa-${estado.faixa}`);
+    document.querySelectorAll(".chip").forEach(c => c.setAttribute("aria-pressed", c === b));
+    desenhar(); window.scrollTo({ top: $("header.topo").offsetHeight, behavior: "smooth" });
+  });
+}
+
+function midiaHTML(m, i = 0) {
+  if (!m.midia.length) {
+    return `<div class="vazio"><span class="num">${String(m.ordem).padStart(2, "0")}</span>Ainda sem fotos ou vídeos</div>`;
+  }
+  const item = m.midia[i];
+  if (item.tipo === "video") {
+    return `<button class="play" data-video="${item.id}" aria-label="Tocar vídeo de ${esc(m.nome)}">
+      <img src="${urlMini(item.id)}" alt="" loading="lazy"><span></span></button><span class="tipo">vídeo</span>`;
+  }
+  const gif = item.tipo === "gif";
+  return `<img src="${urlImagem(item.id, gif)}" data-zoom="${item.id}" data-gif="${gif}" alt="${esc(m.nome)}" loading="lazy"
+    onerror="this.onerror=null;this.src='${urlMini(item.id)}'">${gif ? '<span class="tipo">gif</span>' : ""}`;
+}
+
+function cartao(m, onde) {
+  const minis = m.midia.length > 1 ? `<div class="miniaturas">${m.midia.map((x, i) =>
+    `<button data-i="${i}" aria-current="${i === 0}" aria-label="${x.tipo} ${i + 1}"><img src="${urlMini(x.id)}" alt="" loading="lazy"></button>`).join("")}</div>` : "";
+  return `<article class="mov" data-id="${m.pasta}">
+    <div class="midia${m.midia.length ? "" : " sem"}">${midiaHTML(m)}</div>${minis}
+    <div class="corpo">
+      <h4 class="nome"><span class="o">${String(m.ordem).padStart(2, "0")}</span><span class="nome-txt">${esc(m.nome)}</span></h4>
+      ${onde ? `<div class="onde">${esc(onde)}</div>` : ""}
+      ${m.descricao ? `<p class="desc">${esc(m.descricao)}</p>` : ""}
+      <a class="drive" href="${urlPasta(m.pasta)}" target="_blank" rel="noopener">Pasta no Drive ↗</a>
+    </div></article>`;
+}
+
+function teoriaHTML(f) {
+  const t = estado.teoria[f.ordem]; if (!t) return "";
+  const blocos = [];
+  if (t.iron?.length) blocos.push(`<div class="bloco"><h4>Iron · Teoria</h4><ul>${t.iron.map(x => `<li>${esc(x)}</li>`).join("")}</ul></div>`);
+  if (t.pontos_vulneraveis?.length) blocos.push(`<div class="bloco"><h4>Principais pontos vulneráveis</h4><ol>${t.pontos_vulneraveis.map(x => `<li>${esc(x)}</li>`).join("")}</ol></div>`);
+  if (t.kuryong?.length) blocos.push(`<div class="bloco"><h4>Kuryong · Comandos</h4><table>${t.kuryong.map(([k, p]) => `<tr><td>${esc(k)}</td><td>${esc(p)}</td></tr>`).join("")}</table></div>`);
+  if (t.variacoes) blocos.push(`<div class="bloco"><h4>Variações</h4><table>${Object.entries(t.variacoes).map(([k, v]) => `<tr><td>${esc(k)}</td><td>${esc(v)}</td></tr>`).join("")}</table></div>`);
+  return blocos.length ? `<section class="cat"><h3><span class="n">★</span>Teoria e comandos</h3><div class="teoria">${blocos.join("")}</div></section>` : "";
+}
+
+let indice = {};
+function desenhar() {
+  indice = {};
+  const q = sem(estado.busca.trim());
+  const dica = `<div class="dica-estudo">Modo estudo: olhe a foto ou o vídeo, diga o nome do movimento e toque no cartão para conferir.</div>`;
+  let html = "";
+  if (q) {
+    const achados = [];
+    estado.dados.faixas.forEach(f => f.categorias.forEach(c => c.movimentos.forEach(m => {
+      if (sem(m.nome).includes(q)) { achados.push(cartao(m, `${f.gub} · ${c.nome}`)); indice[m.pasta] = m; }
+    })));
+    html = achados.length
+      ? `${dica}<section class="cat"><h3>${achados.length} resultado${achados.length > 1 ? "s" : ""} para “${esc(estado.busca.trim())}”</h3><div class="grade">${achados.join("")}</div></section>`
+      : `<p class="nada">Nenhum movimento encontrado.</p>`;
+  } else {
+    const f = estado.dados.faixas.find(x => x.ordem === estado.faixa) || estado.dados.faixas[0];
+    const [c1, c2] = cor(f.ordem);
+    const n = f.categorias.reduce((a, c) => a + c.movimentos.length, 0);
+    const comMidia = f.categorias.reduce((a, c) => a + c.movimentos.filter(m => m.midia.length).length, 0);
+    html = `<div class="faixa-cab" style="--c1:${c1};--c2:${c2}"><span class="tira"></span>
+        <h2>${esc(f.nome)} <span class="gub">${esc(f.gub)}</span></h2></div>
+      <p class="resumo">${n} movimentos · ${comMidia} com fotos ou vídeos</p>${dica}`;
+    f.categorias.filter(c => c.movimentos.length).forEach(c => {
+      c.movimentos.forEach(m => indice[m.pasta] = m);
+      html += `<section class="cat"><h3><span class="n">${c.ordem}</span>${esc(c.nome)}${c.subtitulo ? `<small>${esc(c.subtitulo)}</small>` : ""}</h3>
+        ${c.descricao ? `<p class="resumo">${esc(c.descricao)}</p>` : ""}
+        <div class="grade">${c.movimentos.map(m => cartao(m)).join("")}</div></section>`;
+    });
+    html += teoriaHTML(f);
+  }
+  $("#conteudo").innerHTML = html;
+}
+
+function aplicarEstudo() {
+  document.body.classList.toggle("estudando", estado.estudo);
+  $("#estudo").setAttribute("aria-pressed", estado.estudo);
+}
+
+$("#estudo").addEventListener("click", () => {
+  estado.estudo = !estado.estudo;
+  try { localStorage.setItem("tkd-estudo", estado.estudo ? "1" : "0"); } catch (e) {}
+  document.querySelectorAll(".mov.revelado").forEach(m => m.classList.remove("revelado"));
+  aplicarEstudo();
+});
+
+let t;
+$("#busca").addEventListener("input", e => { clearTimeout(t); t = setTimeout(() => { estado.busca = e.target.value; desenhar(); }, 150); });
+
+$("#conteudo").addEventListener("click", e => {
+  const card = e.target.closest(".mov"); if (!card) return;
+  const mov = indice[card.dataset.id];
+  const play = e.target.closest(".play");
+  if (play) {
+    play.parentElement.innerHTML = `<iframe src="https://drive.google.com/file/d/${play.dataset.video}/preview" allow="autoplay; fullscreen" allowfullscreen title="Vídeo"></iframe>`;
+    return;
+  }
+  const mini = e.target.closest(".miniaturas button");
+  if (mini && mov) {
+    card.querySelector(".midia").innerHTML = midiaHTML(mov, +mini.dataset.i);
+    card.querySelectorAll(".miniaturas button").forEach(b => b.setAttribute("aria-current", b === mini));
+    return;
+  }
+  const img = e.target.closest("img[data-zoom]");
+  if (img && !estado.estudo) {
+    $("#zoom img").src = urlImagem(img.dataset.zoom, img.dataset.gif === "true").replace("=w1000", "=w2000");
+    $("#zoom").classList.add("aberto");
+    return;
+  }
+  if (estado.estudo && !e.target.closest("a")) card.classList.toggle("revelado");
+});
+$("#zoom").addEventListener("click", () => $("#zoom").classList.remove("aberto"));
+document.addEventListener("keydown", e => { if (e.key === "Escape") $("#zoom").classList.remove("aberto"); });
+
+iniciar();
+</script>
+</body>
+</html>

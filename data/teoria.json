@@ -1,0 +1,53 @@
+{
+  "_comentario": "Conteúdo de teoria (Iron), comandos (Kuryong) e variações das notas de rodapé, por faixa. Editado à mão, porque não vem do Drive. A chave é o número da faixa.",
+  "1": {
+    "iron": [
+      "Saudação ao Dojan",
+      "Saudação ao Professor/Mestre",
+      "Saudação à Bandeira",
+      "Como amarrar a faixa",
+      "Regras básicas da academia"
+    ],
+    "kuryong": [
+      ["Chi-o", "Descansar"],
+      ["Jum-bi", "Preparar"],
+      ["Kiun lhe", "Cumprimentar"],
+      ["Kukki e Terraio, Kiun lhe", "Saudação às Bandeiras"],
+      ["Kuman", "Parar"],
+      ["Ilo-so", "Levantar"],
+      ["Murup Kuro", "Ajoelhar"],
+      ["Parô", "Cessar"],
+      ["Shidjak", "Começar"],
+      ["Tchariot", "Sentido"]
+    ],
+    "variacoes": {
+      "BalKiSull": "Gulô, Onmondolho",
+      "Tuio": "Dubal Dangsong, Bacuo, Idan, Nomo"
+    }
+  },
+  "2": {
+    "iron": ["Ordem das faixas", "Juramento do Aluno"],
+    "variacoes": {
+      "BalKiSull": "Gulô, Onmondolho",
+      "Tuio": "Dubal Dangsong, Bacuo, Idan, Nomo"
+    }
+  },
+  "3": {
+    "iron": ["Contagem de 1 a 10", "Principais pontos vulneráveis"],
+    "pontos_vulneraveis": ["plexo", "maxilar", "têmpora", "nuca", "pescoço", "garganta", "costelas", "coluna", "genital", "joelho"],
+    "variacoes": {
+      "BalKiSull": "Gulô, Onmondolho, Tuio Onmondolho",
+      "Tuio": "Dubal Dangsong, Bacuo, Idan, Nomo"
+    }
+  },
+  "4": {
+    "iron": ["Significado das faixas"],
+    "variacoes": {
+      "BalKiSull": "Gulô, Onmondolho, Tuio Onmondolho",
+      "Tuio": "Dubal Dangsong, Bacuo, Idan, Nomo"
+    }
+  },
+  "5": {
+    "iron": ["Regras básicas de competição Kiorugui"]
+  }
+}
